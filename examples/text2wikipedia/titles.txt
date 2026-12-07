@@ -1,0 +1,12 @@
+# Wikipedia articles to download into one corpus, one title per line.
+# Lines starting with # are ignored. Redirects are followed. Missing pages are skipped with a message.
+Solar System
+Bicycle
+Honey bee
+Mount Everest
+Chess
+Printing press
+Ocean
+Telescope
+Bread
+Volcano
